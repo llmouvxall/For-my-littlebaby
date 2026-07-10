@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><meta name=viewport content="width=device-width,initial-scale=1">
+<title>For Mazey ❤️</title><style>
+html,body{margin:0;height:100%;overflow:hidden;background:linear-gradient(#08142f,#000);font-family:Georgia;color:#fff}
+#bg{position:fixed;inset:0}
+.star{position:absolute;width:2px;height:2px;background:#fff;border-radius:50%;animation:tw 2s infinite alternate}
+@keyframes tw{to{opacity:.2}}
+#cover,#letter{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-direction:column}
+#letter{display:none;padding:20px;box-sizing:border-box}
+.card{max-width:700px;background:rgba(255,255,255,.12);padding:25px;border-radius:18px;backdrop-filter:blur(8px)}
+button{padding:16px 30px;border-radius:30px;border:none;background:#ff4f7d;color:#fff;font-size:22px}
+.f{position:fixed;top:-10vh;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(120vh)}}
+</style></head><body>
+<div id=bg></div>
+<div id=cover><h1>For My Queen ❤️</h1><button id=open>Open My Heart ❤️</button></div>
+<div id=letter><div class=card><h2>Good morning my Queen, my sleepy girl and my lovely baby🥹.</h2>
+<p>You are my peace in difficult moments, my happiest thought in quiet ones, and the person who makes every dream worth chasing. Your smile is my favorite sunrise, your laughter is my favorite melody, and your love is the greatest gift I have ever received.</p>
+<p>I love you more than distance can measure, more than time can count, and more than words could ever fully express.</p>
+<p><b>Your annoying knight, Mouad ❤️</b></p></div></div>
+<audio id=audio loop preload="auto">
+<source src="Eric Carmen - Love Is All That Matters (Lyrics)(MP3_160K).mp3" type="audio/mpeg">
+</audio>
+<script>
+const bg=document.getElementById('bg');
+for(let i=0;i<220;i++){let s=document.createElement('div');s.className='star';s.style.left=Math.random()*100+'%';s.style.top=Math.random()*100+'%';s.style.animationDuration=(1+Math.random()*3)+'s';bg.appendChild(s);}
+function drop(ch){let e=document.createElement('div');e.className='f';e.textContent=ch;e.style.left=Math.random()*100+'%';e.style.fontSize=(18+Math.random()*20)+'px';e.style.animationDuration=(6+Math.random()*5)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),11000);}
+setInterval(()=>drop('🌹'),800);setInterval(()=>drop('💖'),600);
+document.getElementById('open').onclick=async()=>{
+cover.style.display='none';letter.style.display='flex';
+try{await audio.play();}catch(e){console.log(e);}
+};
+</script></body></html>
